@@ -1,0 +1,8 @@
+json{
+  "crons": [
+    {
+      "path": "/api/cron",
+      "schedule": "5 21 * * 1-5"
+    }
+  ]
+}
